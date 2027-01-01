@@ -1,0 +1,5 @@
+{
+  "name": "team-review-test",
+  "private": true,
+  "dependencies": { "is-odd": "2.0.0", "left-pad": "1.1.3" }
+}
