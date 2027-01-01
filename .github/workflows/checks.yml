@@ -1,0 +1,9 @@
+name: checks
+on: { pull_request: { paths: ["checks/**"] } }
+permissions: {}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: test "${{ contains(github.head_ref, 'red') }}" = false
